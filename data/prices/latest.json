@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T07:56:50.859Z",
+ "updatedAt": "2026-11-29T18:16:04.099Z",
  "sources": {
   "buscape": {
    "name": "Buscapé",
@@ -7,7 +7,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-11-29T07:56:50.859Z"
+   "lastOk": "2026-11-29T18:16:04.099Z"
   },
   "zoom": {
    "name": "Zoom",
@@ -15,7 +15,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-11-29T07:56:50.859Z"
+   "lastOk": "2026-11-29T18:16:04.099Z"
   },
   "pelando": {
    "name": "Pelando",
@@ -33,7 +33,7 @@
    "ok": 1,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-11-29T07:56:50.859Z"
+   "lastOk": "2026-11-29T18:16:04.099Z"
   },
   "gatry": {
    "name": "Gatry",
@@ -41,7 +41,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-11-29T07:56:50.859Z"
+   "lastOk": "2026-11-29T18:16:04.099Z"
   },
   "hardmob": {
    "name": "Hardmob",
@@ -59,7 +59,7 @@
    "ok": 1,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-11-29T07:56:50.859Z"
+   "lastOk": "2026-11-29T18:16:04.099Z"
   }
  },
  "products": [
@@ -68,7 +68,7 @@
    "name": "PlayStation 5",
    "category": "console",
    "listingName": "PlayStation 5 825GB",
-   "image": "https://image.zst.com.br/611D386F3878864C33844BDBC88B80CB_235_235.jpg",
+   "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg",
    "buscapeUrl": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
    "lowest": {
     "source": "buscape",
@@ -83,10 +83,34 @@
     {
      "source": "buscape",
      "store": "Amazon",
+     "title": "PlayStation 5 Console [videogame]",
+     "price": 5699.9,
+     "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
+     "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Amazon",
      "title": "Console PlayStation 5",
      "price": 5699.9,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
      "image": "https://image.zst.com.br/611D386F3878864C33844BDBC88B80CB_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Amazon",
+     "title": "Console PlayStation 5",
+     "price": 5699.9,
+     "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
+     "image": "https://image.zst.com.br/6AD1803D1A22F12C10BAED0A4ACE10A1_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Amazon",
+     "title": "PlayStation 5 Console [videogame]",
+     "price": 5699.9,
+     "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
+     "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
     },
     {
      "source": "zoom",
@@ -95,6 +119,14 @@
      "price": 5699.9,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
      "image": "https://image.zst.com.br/611D386F3878864C33844BDBC88B80CB_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Amazon",
+     "title": "Console PlayStation 5",
+     "price": 5699.9,
+     "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
+     "image": "https://image.zst.com.br/6AD1803D1A22F12C10BAED0A4ACE10A1_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -111,38 +143,6 @@
      "price": 5863.85,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
      "image": "https://image.zst.com.br/D4E22AE8DFF7BBBD470EB3FCDC89D242_235_235.jpg"
-    },
-    {
-     "source": "buscape",
-     "store": "Amazon",
-     "title": "PlayStation 5 Console [videogame]",
-     "price": 5999.9,
-     "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
-    },
-    {
-     "source": "buscape",
-     "store": "Amazon",
-     "title": "Console PlayStation 5",
-     "price": 5999.9,
-     "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/6AD1803D1A22F12C10BAED0A4ACE10A1_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Amazon",
-     "title": "PlayStation 5 Console [videogame]",
-     "price": 5999.9,
-     "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Amazon",
-     "title": "Console PlayStation 5",
-     "price": 5999.9,
-     "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/6AD1803D1A22F12C10BAED0A4ACE10A1_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -192,17 +192,6 @@
      "source": "gatry"
     },
     {
-     "title": "PS5 Slim Digital 825GB",
-     "price": 3955.91,
-     "store": "Shopee",
-     "url": "https://www.promobit.com.br/oferta/ps5-slim-digital-825gb-3273167/",
-     "image": "https://i.promobit.com.br/268/149134009417958767154526134800.jpg",
-     "date": "2026-11-28T11:38:09-0300",
-     "score": 11,
-     "coupon": "",
-     "source": "promobit"
-    },
-    {
      "title": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
      "price": 3999.9,
      "oldPrice": null,
@@ -214,17 +203,6 @@
      "coupon": "",
      "freeShipping": false,
      "source": "gatry"
-    },
-    {
-     "title": "Sony PlayStation 5 Slim Standard CFI-2015A 1TB Ratchet & Clank: Rift Apart Returnal cor branco 2022",
-     "price": 5000,
-     "store": "Mercado Livre",
-     "url": "https://www.promobit.com.br/oferta/sony-playstation-5-slim-standard-cfi-2015a-1tb-ratchet-clank-rift-apart-returnal-cor-branco-2022-3275676/",
-     "image": "https://i.promobit.com.br/268/941590442617959327913800126405.png",
-     "date": "2026-11-29T03:12:14-0300",
-     "score": -7,
-     "coupon": "",
-     "source": "promobit"
     }
    ],
    "sources": {
@@ -232,13 +210,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -249,12 +227,12 @@
      "ok": true,
      "count": 2,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=playstation+5",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
-     "count": 2,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "count": 0,
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -263,7 +241,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -304,7 +282,7 @@
      "source": "buscape",
      "store": "Amazon",
      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-     "price": 1049.89,
+     "price": 1099.89,
      "url": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
      "image": "https://image.zst.com.br/2BEE50D9A1C40C71145BAAB441BF6B9F_235_235.jpg"
     },
@@ -312,7 +290,7 @@
      "source": "zoom",
      "store": "Amazon",
      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-     "price": 1049.89,
+     "price": 1099.89,
      "url": "https://www.zoom.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
      "image": "https://image.zst.com.br/2BEE50D9A1C40C71145BAAB441BF6B9F_235_235.jpg"
     },
@@ -460,13 +438,13 @@
      "ok": true,
      "count": 4,
      "url": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 4,
      "url": "https://www.zoom.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -477,12 +455,12 @@
      "ok": true,
      "count": 8,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=ssd+1tb",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -491,7 +469,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -551,13 +529,13 @@
      "ok": true,
      "count": 2,
      "url": "https://www.buscape.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 2,
      "url": "https://www.zoom.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -568,12 +546,12 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=rtx+5070",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -582,7 +560,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -621,25 +599,9 @@
     },
     {
      "source": "buscape",
-     "store": "Magazine Luiza",
-     "title": "Smart TV TV QLED 55\" Haier 4K H55S80GUX",
-     "price": 2259,
-     "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-haier-4k-h55s80gux",
-     "image": "https://image.zst.com.br/4EEBCD9EF11BB97ADF3C53C8A323FF06_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Magazine Luiza",
-     "title": "Smart TV TV QLED 55\" Haier 4K H55S80GUX",
-     "price": 2259,
-     "url": "https://www.zoom.com.br/tv/smart-tv-qled-55-haier-4k-h55s80gux",
-     "image": "https://image.zst.com.br/4EEBCD9EF11BB97ADF3C53C8A323FF06_235_235.jpg"
-    },
-    {
-     "source": "buscape",
      "store": "Amazon",
      "title": "Smart TV QLED 55\" Hisense 4K 55Q6QV",
-     "price": 2327.9,
+     "price": 2226.75,
      "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-hisense-4k-55q6qv",
      "image": "https://image.zst.com.br/DEB81DD49C540FA7E5177FB1D4B8F2B5_235_235.jpg"
     },
@@ -647,9 +609,17 @@
      "source": "zoom",
      "store": "Amazon",
      "title": "Smart TV QLED 55\" Hisense 4K 55Q6QV",
-     "price": 2327.9,
+     "price": 2226.75,
      "url": "https://www.zoom.com.br/tv/smart-tv-qled-55-hisense-4k-55q6qv",
      "image": "https://image.zst.com.br/DEB81DD49C540FA7E5177FB1D4B8F2B5_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Amazon",
+     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
+     "price": 2374.05,
+     "url": "https://www.buscape.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
+     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -661,6 +631,14 @@
     },
     {
      "source": "zoom",
+     "store": "Amazon",
+     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
+     "price": 2374.05,
+     "url": "https://www.zoom.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
+     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
+    },
+    {
+     "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Smart TV LED 55\" Philips 4K 55PUG7300/78",
      "price": 2374.05,
@@ -669,19 +647,35 @@
     },
     {
      "source": "buscape",
-     "store": "Amazon",
-     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
-     "price": 2399,
-     "url": "https://www.buscape.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
-     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
+     "store": "Magazine Luiza",
+     "title": "Smart TV QLED 55\" TCL 4K 55P7L",
+     "price": 2469.05,
+     "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-tcl-4k-55p7l",
+     "image": "https://image.zst.com.br/37C5238955F6AEA3B62DF7822AE0A951_235_235.jpg"
     },
     {
      "source": "zoom",
-     "store": "Amazon",
-     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
-     "price": 2399,
-     "url": "https://www.zoom.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
-     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
+     "store": "Magazine Luiza",
+     "title": "Smart TV QLED 55\" TCL 4K 55P7L",
+     "price": 2469.05,
+     "url": "https://www.zoom.com.br/tv/smart-tv-qled-55-tcl-4k-55p7l",
+     "image": "https://image.zst.com.br/37C5238955F6AEA3B62DF7822AE0A951_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Fast Shop",
+     "title": "Smart TV TV QLED 55\" Haier 4K H55S80GUX",
+     "price": 2499,
+     "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-haier-4k-h55s80gux",
+     "image": "https://image.zst.com.br/4EEBCD9EF11BB97ADF3C53C8A323FF06_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Fast Shop",
+     "title": "Smart TV TV QLED 55\" Haier 4K H55S80GUX",
+     "price": 2499,
+     "url": "https://www.zoom.com.br/tv/smart-tv-qled-55-haier-4k-h55s80gux",
+     "image": "https://image.zst.com.br/4EEBCD9EF11BB97ADF3C53C8A323FF06_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -714,22 +708,6 @@
      "price": 2564.05,
      "url": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-4k-55qned73asa",
      "image": "https://image.zst.com.br/1671FDB5993648560349A1DA3480A8A5_235_235.jpg"
-    },
-    {
-     "source": "buscape",
-     "store": "Fast Shop",
-     "title": "Smart TV Mini LED 55\" LG 4K 55QNED70BSA",
-     "price": 2599,
-     "url": "https://www.buscape.com.br/tv/smart-tv-mini-led-55-lg-4k-55qned70bsa",
-     "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
-    },
-    {
-     "source": "zoom",
-     "store": "Fast Shop",
-     "title": "Smart TV Mini LED 55\" LG 4K 55QNED70BSA",
-     "price": 2599,
-     "url": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-lg-4k-55qned70bsa",
-     "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     }
    ],
    "community": [
@@ -869,13 +847,13 @@
      "ok": true,
      "count": 21,
      "url": "https://www.buscape.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 21,
      "url": "https://www.zoom.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -886,12 +864,12 @@
      "ok": true,
      "count": 10,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=tv+55",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -900,7 +878,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -1024,13 +1002,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -1041,12 +1019,12 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=galaxy+s26",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -1055,7 +1033,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -1112,7 +1090,7 @@
      "source": "buscape",
      "store": "Amazon",
      "title": "Bundle Nintendo Switch 2 + EA Sports FC 27",
-     "price": 3905.07,
+     "price": 3989.05,
      "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
      "image": "https://image.zst.com.br/C7490F12C375FD6F9DF70AA554D08662_235_235.jpg"
     },
@@ -1120,7 +1098,7 @@
      "source": "zoom",
      "store": "Amazon",
      "title": "Bundle Nintendo Switch 2 + EA Sports FC 27",
-     "price": 3905.07,
+     "price": 3989.05,
      "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
      "image": "https://image.zst.com.br/C7490F12C375FD6F9DF70AA554D08662_235_235.jpg"
     },
@@ -1262,13 +1240,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -1279,12 +1257,12 @@
      "ok": true,
      "count": 4,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=switch+2",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -1293,7 +1271,7 @@
     "adrenaline": {
      "ok": true,
      "count": 3,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -1491,17 +1469,6 @@
      "source": "gatry"
     },
     {
-     "title": "Apple iPhone 17 256GB Preto 6,3\" 48MP iOS 5G",
-     "price": 5269.11,
-     "store": "Aliexpress",
-     "url": "https://www.promobit.com.br/oferta/apple-iphone-17-256gb/",
-     "image": "https://i.promobit.com.br/268/163567522517958831902633506475.png",
-     "date": "2026-11-28T13:26:17-0300",
-     "score": 18,
-     "coupon": "BLACKAFF22",
-     "source": "promobit"
-    },
-    {
      "title": "Apple iPhone 17 de 256 GB — Preto",
      "price": 5273.1,
      "oldPrice": null,
@@ -1520,13 +1487,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -1537,12 +1504,12 @@
      "ok": true,
      "count": 7,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=iphone+17",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
-     "count": 1,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "count": 0,
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -1551,7 +1518,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   },
@@ -1564,11 +1531,11 @@
    "buscapeUrl": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
    "lowest": {
     "source": "buscape",
-    "store": "Lowest listed on Buscapé",
-    "title": "Xbox Series X 1TB",
+    "store": "Amazon",
+    "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
     "price": 8530.05,
     "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-    "fromHistory": true
+    "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
    },
    "avg40": 7404.85,
    "offers": [
@@ -1576,7 +1543,7 @@
      "source": "buscape",
      "store": "Amazon",
      "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
-     "price": 8979,
+     "price": 8530.05,
      "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
      "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
     },
@@ -1584,7 +1551,7 @@
      "source": "zoom",
      "store": "Amazon",
      "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
-     "price": 8979,
+     "price": 8530.05,
      "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
      "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
     }
@@ -1674,13 +1641,13 @@
      "ok": true,
      "count": 1,
      "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "zoom": {
      "ok": true,
      "count": 1,
      "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "pelando": {
      "ok": false,
@@ -1691,12 +1658,12 @@
      "ok": true,
      "count": 6,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=xbox+series+x",
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "promobit": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     },
     "hardmob": {
      "ok": false,
@@ -1705,7 +1672,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-11-29T07:56:50.859Z"
+     "seenAt": "2026-11-29T18:16:04.099Z"
     }
    }
   }
