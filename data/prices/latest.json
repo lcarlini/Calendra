@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:55:19.476Z",
+ "updatedAt": "2026-12-16T21:22:46.419Z",
  "sources": {
   "buscape": {
    "name": "Buscapé",
@@ -7,7 +7,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-16T11:55:19.476Z"
+   "lastOk": "2026-12-16T21:22:46.419Z"
   },
   "zoom": {
    "name": "Zoom",
@@ -15,7 +15,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-16T11:55:19.476Z"
+   "lastOk": "2026-12-16T21:22:46.419Z"
   },
   "pelando": {
    "name": "Pelando",
@@ -43,7 +43,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-16T11:55:19.476Z"
+   "lastOk": "2026-12-16T21:22:46.419Z"
   },
   "hardmob": {
    "name": "Hardmob",
@@ -61,7 +61,7 @@
    "ok": 1,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-16T11:55:19.476Z"
+   "lastOk": "2026-12-16T21:22:46.419Z"
   }
  },
  "products": [
@@ -102,7 +102,7 @@
      "source": "buscape",
      "store": "Amazon",
      "title": "PlayStation 5 Console [videogame]",
-     "price": 5699.9,
+     "price": 5999.9,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
      "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
     },
@@ -110,7 +110,7 @@
      "source": "zoom",
      "store": "Amazon",
      "title": "PlayStation 5 Console [videogame]",
-     "price": 5699.9,
+     "price": 5999.9,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
      "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
     },
@@ -245,13 +245,13 @@
      "ok": true,
      "count": 4,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 4,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -262,7 +262,7 @@
      "ok": true,
      "count": 7,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=playstation+5",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -275,7 +275,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -332,7 +332,7 @@
      "source": "buscape",
      "store": "KaBuM!",
      "title": "SSD Kingston 1TB Nv3 M.2 Nvme PCIe 4, Leitura 6000MB/s, Gravação 4000MB/s, Ultra Rápido - Snv3s/1000g",
-     "price": 1195.4,
+     "price": 1269.14,
      "url": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
      "image": "https://image.zst.com.br/D95BB126C781A20BF8F3CEE3C213DB06_235_235.jpg"
     },
@@ -340,7 +340,7 @@
      "source": "zoom",
      "store": "KaBuM!",
      "title": "SSD Kingston 1TB Nv3 M.2 Nvme PCIe 4, Leitura 6000MB/s, Gravação 4000MB/s, Ultra Rápido - Snv3s/1000g",
-     "price": 1195.4,
+     "price": 1269.14,
      "url": "https://www.zoom.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
      "image": "https://image.zst.com.br/D95BB126C781A20BF8F3CEE3C213DB06_235_235.jpg"
     }
@@ -456,13 +456,13 @@
      "ok": true,
      "count": 3,
      "url": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 3,
      "url": "https://www.zoom.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -473,7 +473,7 @@
      "ok": true,
      "count": 8,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=ssd+1tb",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -486,7 +486,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -546,13 +546,13 @@
      "ok": true,
      "count": 2,
      "url": "https://www.buscape.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 2,
      "url": "https://www.zoom.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -563,7 +563,7 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=rtx+5070",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -576,7 +576,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -647,11 +647,27 @@
     },
     {
      "source": "buscape",
+     "store": "Magazine Luiza",
+     "title": "Smart TV Mini LED 55\" LG 4K 55QNED70BSA",
+     "price": 2609.1,
+     "url": "https://www.buscape.com.br/tv/smart-tv-mini-led-55-lg-4k-55qned70bsa",
+     "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
+    },
+    {
+     "source": "buscape",
      "store": "Loja Online LG",
      "title": "Smart TV QNED 55\" LG 4K HDR 55QNED80TSA",
      "price": 2609.1,
      "url": "https://www.buscape.com.br/tv/smart-tv-qned-55-lg-4k-hdr-55qned80tsa",
      "image": "https://image.zst.com.br/31F53971BF08F033BCCC0EF24F278D77_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Magazine Luiza",
+     "title": "Smart TV Mini LED 55\" LG 4K 55QNED70BSA",
+     "price": 2609.1,
+     "url": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-lg-4k-55qned70bsa",
+     "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     },
     {
      "source": "zoom",
@@ -679,19 +695,11 @@
     },
     {
      "source": "buscape",
-     "store": "Magazine Luiza",
-     "title": "Smart TV LED 55\" Aiwa 4K HDR AWS-TV-55-BL-01-A",
-     "price": 2699,
-     "url": "https://www.buscape.com.br/tv/smart-tv-led-55-aiwa-4k-hdr-aws-tv-55-bl-01-a-4-hdmi",
-     "image": "https://image.zst.com.br/155293324B60D12800C378B6D45BBAAC_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Magazine Luiza",
-     "title": "Smart TV LED 55\" Aiwa 4K HDR AWS-TV-55-BL-01-A",
-     "price": 2699,
-     "url": "https://www.zoom.com.br/tv/smart-tv-led-55-aiwa-4k-hdr-aws-tv-55-bl-01-a-4-hdmi",
-     "image": "https://image.zst.com.br/155293324B60D12800C378B6D45BBAAC_235_235.jpg"
+     "store": "Amazon",
+     "title": "Smart TV QLED 55\" TCL 4K P7K",
+     "price": 2699.98,
+     "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-tcl-4k-55p7k",
+     "image": "https://image.zst.com.br/CBF7187B48630C4F456D14B761083B61_235_235.jpg"
     },
     {
      "source": "zoom",
@@ -703,27 +711,19 @@
     },
     {
      "source": "buscape",
-     "store": "Amazon",
-     "title": "Smart TV QLED 55\" TCL 4K P7K",
-     "price": 2729.9,
-     "url": "https://www.buscape.com.br/tv/smart-tv-qled-55-tcl-4k-55p7k",
-     "image": "https://image.zst.com.br/CBF7187B48630C4F456D14B761083B61_235_235.jpg"
-    },
-    {
-     "source": "buscape",
      "store": "Magazine Luiza",
-     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
-     "price": 2754.05,
-     "url": "https://www.buscape.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
-     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
+     "title": "Smart TV LED 55\" Aiwa 4K HDR AWS-TV-55-BL-01-A",
+     "price": 2789.91,
+     "url": "https://www.buscape.com.br/tv/smart-tv-led-55-aiwa-4k-hdr-aws-tv-55-bl-01-a-4-hdmi",
+     "image": "https://image.zst.com.br/155293324B60D12800C378B6D45BBAAC_235_235.jpg"
     },
     {
      "source": "zoom",
      "store": "Magazine Luiza",
-     "title": "Smart TV LED 55\" Samsung Vision AI 4K U8000H",
-     "price": 2754.05,
-     "url": "https://www.zoom.com.br/tv/smart-tv-led-55-samsung-4k-hdr-u8000h",
-     "image": "https://image.zst.com.br/7663456510A98364BF050046EFAA5949_235_235.jpg"
+     "title": "Smart TV LED 55\" Aiwa 4K HDR AWS-TV-55-BL-01-A",
+     "price": 2789.91,
+     "url": "https://www.zoom.com.br/tv/smart-tv-led-55-aiwa-4k-hdr-aws-tv-55-bl-01-a-4-hdmi",
+     "image": "https://image.zst.com.br/155293324B60D12800C378B6D45BBAAC_235_235.jpg"
     }
    ],
    "community": [
@@ -871,15 +871,15 @@
    "sources": {
     "buscape": {
      "ok": true,
-     "count": 19,
+     "count": 18,
      "url": "https://www.buscape.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
-     "count": 19,
+     "count": 18,
      "url": "https://www.zoom.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -890,7 +890,7 @@
      "ok": true,
      "count": 10,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=tv+55",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -903,7 +903,7 @@
     "adrenaline": {
      "ok": true,
      "count": 1,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -918,17 +918,17 @@
     "source": "buscape",
     "store": "Magazine Luiza",
     "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-    "price": 4999,
+    "price": 4199.4,
     "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
     "image": "https://image.zst.com.br/5438AB33A2D4F1144E8536D6D794DF28_235_235.jpg"
    },
-   "avg40": 4471.23,
+   "avg40": 4451.24,
    "offers": [
     {
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/5438AB33A2D4F1144E8536D6D794DF28_235_235.jpg"
     },
@@ -936,7 +936,7 @@
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/C00948CA15687160DF683D66B3953FE9_235_235.jpg"
     },
@@ -944,7 +944,7 @@
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/09827B75F4AD23A78D9E2DD0DD3082CF_235_235.jpg"
     },
@@ -952,7 +952,7 @@
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     },
@@ -960,7 +960,7 @@
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     },
@@ -968,7 +968,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/5438AB33A2D4F1144E8536D6D794DF28_235_235.jpg"
     },
@@ -976,7 +976,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/C00948CA15687160DF683D66B3953FE9_235_235.jpg"
     },
@@ -984,7 +984,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/09827B75F4AD23A78D9E2DD0DD3082CF_235_235.jpg"
     },
@@ -992,7 +992,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     },
@@ -1000,7 +1000,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 4999,
+     "price": 4199.4,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://i.zst.com.br/thumbs/51/indsp.gif"
     },
@@ -1008,7 +1008,7 @@
      "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 5165.63,
+     "price": 4339.38,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/19F286539B9037877402782C181AACE9_235_235.jpg"
     },
@@ -1016,7 +1016,7 @@
      "source": "zoom",
      "store": "Magazine Luiza",
      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Trip",
-     "price": 5165.63,
+     "price": 4339.38,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
      "image": "https://image.zst.com.br/19F286539B9037877402782C181AACE9_235_235.jpg"
     }
@@ -1027,13 +1027,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -1044,7 +1044,7 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=galaxy+s26",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -1057,7 +1057,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -1096,22 +1096,6 @@
     },
     {
      "source": "buscape",
-     "store": "Amazon",
-     "title": "Console Nintendo Switch 2 - Modelo Nacional de Tomada | Bateria de até 9 Horas, Inclui Joy-Con com Suporte e Alças, 1 ano de Garantia, Modelo Nacional de Tomada",
-     "price": 4084.9,
-     "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "image": "https://image.zst.com.br/56EFFFAC5BCC66283EA82A741B0F3F9F_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Amazon",
-     "title": "Console Nintendo Switch 2 - Modelo Nacional de Tomada | Bateria de até 9 Horas, Inclui Joy-Con com Suporte e Alças, 1 ano de Garantia, Modelo Nacional de Tomada",
-     "price": 4084.9,
-     "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "image": "https://image.zst.com.br/56EFFFAC5BCC66283EA82A741B0F3F9F_235_235.jpg"
-    },
-    {
-     "source": "buscape",
      "store": "Magazine Luiza",
      "title": "Console Nintendo Switch 2 Nacional Portátil e Doméstico, Preto",
      "price": 4139.9,
@@ -1132,7 +1116,23 @@
      "title": "Console Nintendo Switch 2 - Modelo Nacional de Tomada | Bateria de até 9 Horas, Inclui Joy-Con com Suporte e Alças, 1 ano de Garantia, Modelo Nacional de Tomada",
      "price": 4299.9,
      "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
+     "image": "https://image.zst.com.br/56EFFFAC5BCC66283EA82A741B0F3F9F_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Amazon",
+     "title": "Console Nintendo Switch 2 - Modelo Nacional de Tomada | Bateria de até 9 Horas, Inclui Joy-Con com Suporte e Alças, 1 ano de Garantia, Modelo Nacional de Tomada",
+     "price": 4299.9,
+     "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
      "image": "https://image.zst.com.br/3410D78173BDA1BE743C551008FC10DC_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Amazon",
+     "title": "Console Nintendo Switch 2 - Modelo Nacional de Tomada | Bateria de até 9 Horas, Inclui Joy-Con com Suporte e Alças, 1 ano de Garantia, Modelo Nacional de Tomada",
+     "price": 4299.9,
+     "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
+     "image": "https://image.zst.com.br/56EFFFAC5BCC66283EA82A741B0F3F9F_235_235.jpg"
     },
     {
      "source": "zoom",
@@ -1247,13 +1247,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -1264,7 +1264,7 @@
      "ok": true,
      "count": 5,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=switch+2",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -1277,7 +1277,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -1286,33 +1286,25 @@
    "name": "iPhone 17 256GB",
    "category": "phone",
    "listingName": "iPhone 17 256GB",
-   "image": "https://image.zst.com.br/470B904C58AC2E921AD37964AD57B2BD_235_235.jpg",
+   "image": "https://image.zst.com.br/5159AC380506D4A0A7371FCA80FCA3EE_235_235.jpg",
    "buscapeUrl": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
    "lowest": {
     "source": "buscape",
     "store": "Magazine Luiza",
-    "title": "Apple iPhone 17 256GB Lavanda 6,3\" 48MP iOS 5G, 256GB, Lavanda",
+    "title": "Apple iPhone 17 256GB Azul-névoa 6,3\" 48MP iOS 5G, 256GB, Azul-névoa",
     "price": 5899,
     "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-    "image": "https://image.zst.com.br/470B904C58AC2E921AD37964AD57B2BD_235_235.jpg"
+    "image": "https://image.zst.com.br/5159AC380506D4A0A7371FCA80FCA3EE_235_235.jpg"
    },
    "avg40": 5639.08,
    "offers": [
     {
      "source": "buscape",
      "store": "Magazine Luiza",
-     "title": "Apple iPhone 17 256GB Lavanda 6,3\" 48MP iOS 5G, 256GB, Lavanda",
+     "title": "Apple iPhone 17 256GB Azul-névoa 6,3\" 48MP iOS 5G, 256GB, Azul-névoa",
      "price": 5899,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "image": "https://image.zst.com.br/470B904C58AC2E921AD37964AD57B2BD_235_235.jpg"
-    },
-    {
-     "source": "buscape",
-     "store": "Amazon",
-     "title": "Apple iPhone 17 de 256 GB — Preto",
-     "price": 5899,
-     "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "image": "https://image.zst.com.br/9669F49BC6A7D2E5C197524124EB3FD2_235_235.jpg"
+     "image": "https://image.zst.com.br/5159AC380506D4A0A7371FCA80FCA3EE_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -1325,10 +1317,18 @@
     {
      "source": "buscape",
      "store": "Magazine Luiza",
-     "title": "Apple iPhone 17 256GB Azul-névoa 6,3\" 48MP iOS 5G, 256GB, Azul-névoa",
+     "title": "Apple iPhone 17 256GB Sálvia 6,3\" 48MP iOS 5G, 256GB, Sálvia",
      "price": 5899,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "image": "https://image.zst.com.br/5159AC380506D4A0A7371FCA80FCA3EE_235_235.jpg"
+     "image": "https://image.zst.com.br/10B2F25486AA1B1AA2E85746DFCAB006_235_235.jpg"
+    },
+    {
+     "source": "buscape",
+     "store": "Magazine Luiza",
+     "title": "Apple iPhone 17 256GB Lavanda 6,3\" 48MP iOS 5G, 256GB, Lavanda",
+     "price": 5899,
+     "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
+     "image": "https://image.zst.com.br/470B904C58AC2E921AD37964AD57B2BD_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -1340,11 +1340,11 @@
     },
     {
      "source": "buscape",
-     "store": "Magazine Luiza",
-     "title": "Apple iPhone 17 256GB Sálvia 6,3\" 48MP iOS 5G, 256GB, Sálvia",
+     "store": "KaBuM!",
+     "title": "Iphone 17 256gb Preto",
      "price": 5899,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "image": "https://image.zst.com.br/10B2F25486AA1B1AA2E85746DFCAB006_235_235.jpg"
+     "image": "https://image.zst.com.br/D12BFB286BF1834466194748D58B03CF_235_235.jpg"
     },
     {
      "source": "zoom",
@@ -1388,11 +1388,11 @@
     },
     {
      "source": "zoom",
-     "store": "Magazine Luiza",
-     "title": "Apple iPhone 17 256GB Sálvia 6,3\" 48MP iOS 5G, 256GB, Sálvia",
+     "store": "KaBuM!",
+     "title": "Iphone 17 256gb Preto",
      "price": 5899,
      "url": "https://www.zoom.com.br/celular/celular-apple-iphone-17-256gb",
-     "image": "https://image.zst.com.br/10B2F25486AA1B1AA2E85746DFCAB006_235_235.jpg"
+     "image": "https://image.zst.com.br/D12BFB286BF1834466194748D58B03CF_235_235.jpg"
     }
    ],
    "community": [
@@ -1493,13 +1493,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -1510,7 +1510,7 @@
      "ok": true,
      "count": 7,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=iphone+17",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -1523,7 +1523,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   },
@@ -1532,7 +1532,7 @@
    "name": "Xbox Series X",
    "category": "console",
    "listingName": "Xbox Series X 1TB",
-   "image": "https://image.zst.com.br/089DF62CD0C37136868408CA3FA83429_235_235.jpg",
+   "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg",
    "buscapeUrl": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
    "lowest": {
     "source": "buscape",
@@ -1547,34 +1547,34 @@
     {
      "source": "buscape",
      "store": "Amazon",
-     "title": "Microsoft Consola Xbox Series X 1TB (RRT-00010) (RRT00010)",
-     "price": 7989,
+     "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
+     "price": 7949,
      "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "image": "https://image.zst.com.br/089DF62CD0C37136868408CA3FA83429_235_235.jpg"
+     "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
+    },
+    {
+     "source": "zoom",
+     "store": "Amazon",
+     "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
+     "price": 7949,
+     "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
+     "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
     },
     {
      "source": "buscape",
      "store": "Amazon",
-     "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
-     "price": 7989,
-     "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
-    },
-    {
-     "source": "zoom",
-     "store": "Amazon",
      "title": "Microsoft Consola Xbox Series X 1TB (RRT-00010) (RRT00010)",
-     "price": 7989,
-     "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
+     "price": 9500,
+     "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
      "image": "https://image.zst.com.br/089DF62CD0C37136868408CA3FA83429_235_235.jpg"
     },
     {
      "source": "zoom",
      "store": "Amazon",
-     "title": "Microsoft Xbox Series X 1TB + 1 Controle Sem Fio - Compatível com Milhares de Jogos, Desempenho Ajustado, Jogos Verdadeiros 4K, Até 120 FPS - Cabo HDMI",
-     "price": 7989,
+     "title": "Microsoft Consola Xbox Series X 1TB (RRT-00010) (RRT00010)",
+     "price": 9500,
      "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "image": "https://image.zst.com.br/7BA02201FC87D81AC663AF5454A45ECC_235_235.jpg"
+     "image": "https://image.zst.com.br/089DF62CD0C37136868408CA3FA83429_235_235.jpg"
     }
    ],
    "community": [
@@ -1662,13 +1662,13 @@
      "ok": true,
      "count": 2,
      "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "zoom": {
      "ok": true,
      "count": 2,
      "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "pelando": {
      "ok": false,
@@ -1679,7 +1679,7 @@
      "ok": true,
      "count": 6,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=xbox+series+x",
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     },
     "promobit": {
      "ok": false,
@@ -1692,7 +1692,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-16T11:55:19.476Z"
+     "seenAt": "2026-12-16T21:22:46.419Z"
     }
    }
   }
