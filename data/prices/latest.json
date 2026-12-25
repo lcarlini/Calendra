@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:46:06.502Z",
+ "updatedAt": "2026-12-25T11:03:26.611Z",
  "sources": {
   "buscape": {
    "name": "Buscapé",
@@ -7,7 +7,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-25T01:46:06.502Z"
+   "lastOk": "2026-12-25T11:03:26.611Z"
   },
   "zoom": {
    "name": "Zoom",
@@ -15,7 +15,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-25T01:46:06.502Z"
+   "lastOk": "2026-12-25T11:03:26.611Z"
   },
   "pelando": {
    "name": "Pelando",
@@ -43,7 +43,7 @@
    "ok": 8,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-25T01:46:06.502Z"
+   "lastOk": "2026-12-25T11:03:26.611Z"
   },
   "hardmob": {
    "name": "Hardmob",
@@ -61,7 +61,7 @@
    "ok": 1,
    "failed": 0,
    "errors": [],
-   "lastOk": "2026-12-25T01:46:06.502Z"
+   "lastOk": "2026-12-25T11:03:26.611Z"
   }
  },
  "products": [
@@ -74,13 +74,13 @@
    "buscapeUrl": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
    "lowest": {
     "source": "buscape",
-    "store": "Amazon",
-    "title": "PlayStation 5 Console [videogame]",
-    "price": 5999.9,
+    "store": "Lowest listed on Buscapé",
+    "title": "PlayStation 5 825GB",
+    "price": 4199,
     "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-    "image": "https://image.zst.com.br/13841AD4CC6E6D0D8518F0629D2C3CDA_235_235.jpg"
+    "fromHistory": true
    },
-   "avg40": 4244.02,
+   "avg40": 4199,
    "offers": [
     {
      "source": "buscape",
@@ -104,7 +104,7 @@
      "title": "PlayStation®5 Pro",
      "price": 7999.9,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/4A0D0046D25B7E43975484B0C297D480_235_235.jpg"
+     "image": "https://image.zst.com.br/4AB5A7D9C327B0B22108509D3F02CB4B_235_235.jpg"
     },
     {
      "source": "buscape",
@@ -112,7 +112,7 @@
      "title": "PlayStation®5 Pro",
      "price": 7999.9,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "image": "https://image.zst.com.br/4AB5A7D9C327B0B22108509D3F02CB4B_235_235.jpg"
+     "image": "https://image.zst.com.br/4A0D0046D25B7E43975484B0C297D480_235_235.jpg"
     },
     {
      "source": "zoom",
@@ -255,13 +255,13 @@
      "ok": true,
      "count": 3,
      "url": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 3,
      "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -272,7 +272,7 @@
      "ok": true,
      "count": 9,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=playstation+5",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -285,7 +285,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -476,13 +476,13 @@
      "ok": true,
      "count": 3,
      "url": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 3,
      "url": "https://www.zoom.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -493,7 +493,7 @@
      "ok": true,
      "count": 8,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=ssd+1tb",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -506,7 +506,7 @@
     "adrenaline": {
      "ok": true,
      "count": 1,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -566,13 +566,13 @@
      "ok": true,
      "count": 2,
      "url": "https://www.buscape.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 2,
      "url": "https://www.zoom.com.br/placa-de-video/placa-de-video-nvidia-geforce-rtx-5070-12-gb-gddr7-192-bits-gigabyte-windforce-oc-sff",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -583,7 +583,7 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=rtx+5070",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -596,7 +596,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -893,13 +893,13 @@
      "ok": true,
      "count": 20,
      "url": "https://www.buscape.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 20,
      "url": "https://www.zoom.com.br/tv/tamanho-55-polegadas",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -910,7 +910,7 @@
      "ok": true,
      "count": 10,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=tv+55",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -923,7 +923,7 @@
     "adrenaline": {
      "ok": true,
      "count": 1,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -1047,13 +1047,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -1064,7 +1064,7 @@
      "ok": true,
      "count": 0,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=galaxy+s26",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -1077,7 +1077,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -1303,13 +1303,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/console-de-video-game/console-switch-2-com-joy-con-nintendo",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -1320,7 +1320,7 @@
      "ok": true,
      "count": 7,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=switch+2",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -1333,7 +1333,7 @@
     "adrenaline": {
      "ok": true,
      "count": 1,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -1549,13 +1549,13 @@
      "ok": true,
      "count": 6,
      "url": "https://www.buscape.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 6,
      "url": "https://www.zoom.com.br/celular/celular-apple-iphone-17-256gb",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -1566,7 +1566,7 @@
      "ok": true,
      "count": 7,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=iphone+17",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -1579,7 +1579,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   },
@@ -1718,13 +1718,13 @@
      "ok": true,
      "count": 2,
      "url": "https://www.buscape.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "zoom": {
      "ok": true,
      "count": 2,
      "url": "https://www.zoom.com.br/console-de-video-game/console-xbox-series-x-microsoft",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "pelando": {
      "ok": false,
@@ -1735,7 +1735,7 @@
      "ok": true,
      "count": 6,
      "url": "https://gatry.com/v1/promotions?limit=10&offset=0&sort=recency&q=xbox+series+x",
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     },
     "promobit": {
      "ok": false,
@@ -1748,7 +1748,7 @@
     "adrenaline": {
      "ok": true,
      "count": 0,
-     "seenAt": "2026-12-25T01:46:06.502Z"
+     "seenAt": "2026-12-25T11:03:26.611Z"
     }
    }
   }
